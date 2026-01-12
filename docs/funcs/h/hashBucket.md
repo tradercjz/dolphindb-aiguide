@@ -1,0 +1,30 @@
+# hashBucket
+
+## 语法
+
+`hashBucket(X, buckets)`
+
+## 参数
+
+**X** 可以是标量或向量。
+
+**buckets** 是一个正整数。
+
+## 详情
+
+将 *X* 中的每个元素哈希到指定数量的桶中，并返回对应的桶编号。
+
+## 例子
+
+```
+hashBucket(34 45 67, 10);
+
+// output
+[4,5,7]
+
+hashBucket(`AAPL`TSLA`GS`MS`GE`BA`UAL`WMT, 10);
+
+// output
+[9,4,1,8,3,7,5,2]
+```
+
